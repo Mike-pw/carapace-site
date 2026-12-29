@@ -1,5 +1,5 @@
 {
-  "name": "[Shop name]",
+  "name": "Mike's Bikes",
   "setup": false,
   "nav": [
     { "label": "Home", "href": "/" },
