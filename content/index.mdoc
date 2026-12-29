@@ -1,10 +1,54 @@
 ---
-title: Your site is live
-description: A new Carapace site, already on the internet. Tell Claude what it is for and it builds your pages.
+title: Mike's Bikes | Local bike repairs
+description: A local bike repair shop. See what we fix, where to find us, when we are open and how to get in touch.
 ---
 
-# Your site is live
+# Bike repairs, close to home
 
-This is a placeholder page. Your site is already on the internet, and every change you approve goes live automatically.
+We're a bike repair shop in [town or neighbourhood]. Bring your bike in and we'll get it rolling again.
 
-The next step is to tell Claude what your site is for. It will ask a few questions and build your pages.
+{% stack direction="row" gap="sm" %}
+{% button href="/visit/" label="Find or contact us" /%}
+
+{% button href="/services/" label="See what we do" tone="plain" /%}
+{% /stack %}
+
+{% media
+   src="./bike.svg"
+   alt="Drawing of a bicycle with a yellow frame on a green background" /%}
+
+## What we do
+
+{% grid columns=3 %}
+{% card %}
+### {% icon name="wrench" /%} Repairs
+
+Punctures, brakes, gears, chains and wheels.
+{% /card %}
+
+{% card %}
+### {% icon name="settings" /%} Servicing
+
+A full check and tune-up to keep your bike running well.
+{% /card %}
+
+{% card %}
+### {% icon name="package" /%} Parts
+
+Worn parts replaced and new ones fitted.
+{% /card %}
+{% /grid %}
+
+[See everything we do](/services/)
+
+{% section tone="accent" %}
+## Come and see us
+
+**Where:** [Street address, town, postcode]
+
+**Open:** [Opening days and hours]
+
+**Phone:** [Phone number]
+
+[Directions, hours and contact details](/visit/)
+{% /section %}
