@@ -1,5 +1,10 @@
 {
-  "name": "My new site",
-  "setup": true,
-  "nav": [{ "label": "Home", "href": "/" }]
+  "name": "[Shop name]",
+  "setup": false,
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "What we do", "href": "/services/" },
+    { "label": "Visit and contact", "href": "/visit/" }
+  ],
+  "footer": "Bike repairs in [town or neighbourhood]"
 }
