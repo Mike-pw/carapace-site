@@ -3,7 +3,7 @@
   "setup": false,
   "nav": [
     { "label": "Home", "href": "/" },
-    { "label": "Services offered", "href": "/services/" },
+    { "label": "What we do", "href": "/services/" },
     { "label": "Visit and contact", "href": "/visit/" }
   ],
   "footer": "Bike repairs in [town or neighbourhood]"
